@@ -18,7 +18,7 @@ and stream in as they finish; one failing check never blocks the report.
 
 ## Nortara
 
-<img src="assets/nortara.gif" alt="Scrolling through the Nortara landing page: hero with a leather notebook and compass, services and how it works" width="100%">
+<img src="assets/nortara.webp" alt="Scrolling through the Nortara landing page: hero with a leather notebook and compass, services and how it works" width="100%">
 
 A landing page for a financial management consultancy for small businesses in
 Brazil. Static export, local fonts, client JavaScript limited to the mobile
