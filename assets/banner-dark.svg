@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Leonardo Silva. Small, careful tools for the web.">
+  <defs>
+    <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3DA8FF" stroke-opacity="0.09" stroke-width="1"/></pattern>
+    <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#3DA8FF" stroke-opacity="0.18" stroke-width="1"/></pattern>
+    <linearGradient id="f" x1="60" y1="30" x2="180" y2="210" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#6BCFFA"/><stop offset=".46" stop-color="#2E8BFF"/><stop offset="1" stop-color="#0B4FF5"/></linearGradient>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#060A14"/>
+  <rect width="1200" height="300" rx="16" fill="url(#g)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#G)"/>
+  <g transform="translate(72 66) scale(.7)">
+    <g transform="translate(38.3 53.5) scale(.675)" fill="url(#f)">
+      <path d="M18 4H41V132H124L111 155H18Z"/>
+      <path d="M77 25H140A84 84 0 0 1 140 193H109L122 171H140A62 62 0 0 0 140 47H77Z"/>
+    </g>
+  </g>
+  <line x1="268" y1="96" x2="268" y2="204" stroke="#3DA8FF" stroke-opacity=".35"/>
+  <text x="300" y="138" fill="#EAF2FF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">Leonardo Silva</text>
+  <text x="301" y="178" fill="#9FB3CE" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22">Small, careful tools for the web.</text>
+  <text x="301" y="214" fill="#5CE1E6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="2">RIO DE JANEIRO · LSDIAS.DEV</text>
+  <g stroke="#5CE1E6" stroke-width="1.5" fill="none" stroke-opacity=".8"><path d="M1100 40h40v40"/><path d="M100 260H60v-40"/></g>
+</svg>
