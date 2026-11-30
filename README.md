@@ -24,7 +24,7 @@ A landing page for a financial management consultancy for small businesses in
 Brazil. Static export, local fonts, client JavaScript limited to the mobile
 menu and scroll interactions. Launching soon.
 
-## Concept projects
+## More work
 
 <table>
   <tr>
@@ -46,17 +46,11 @@ menu and scroll interactions. Launching soon.
       An integrated clinic, with a step-by-step booking simulation. No data leaves the page.</p>
     </td>
     <td width="50%" valign="top">
-      <p><br>Concepts are labeled as such on the site, and each one has an engineering tour of how it was built.</p>
+      <p><br>Each one has a walkthrough of how it was built.</p>
       <p><a href="https://www.lsdias.dev/en">See them on lsdias.dev →</a></p>
     </td>
   </tr>
 </table>
-
-## Recently shipped
-
-<!-- shipped:start -->
-_Nothing released yet._
-<!-- shipped:end -->
 
 ---
 
