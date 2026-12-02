@@ -46,7 +46,7 @@ menu and scroll interactions. Launching soon.
       A bilingual clinic demo with an animated Canvas sky. Choose a specialty, book a visit, then reschedule or cancel it in the browser.</p>
     </td>
     <td width="50%" valign="top">
-      <p><br>Each one has a walkthrough of how it was built.</p>
+      <p><br>Três Grãos and Routebound include a walkthrough of how they were built.</p>
       <p><a href="https://www.lsdias.dev/en">See them on lsdias.dev →</a></p>
     </td>
   </tr>
