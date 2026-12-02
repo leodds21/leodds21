@@ -41,9 +41,9 @@ menu and scroll interactions. Launching soon.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/aurora.jpg" alt="Aurora Clinic home page: care that connects every part of your health" width="100%">
+      <img src="assets/aurora.jpg" alt="Northern lights above a fjord on the Aurora Clinic appointment demo" width="100%">
       <p><strong>Aurora Clinic</strong><br>
-      An integrated clinic, with a step-by-step booking simulation. No data leaves the page.</p>
+      A bilingual clinic demo with an animated Canvas sky. Choose a specialty, book a visit, then reschedule or cancel it in the browser.</p>
     </td>
     <td width="50%" valign="top">
       <p><br>Each one has a walkthrough of how it was built.</p>
