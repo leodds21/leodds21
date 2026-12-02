@@ -1,10 +1,10 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Leonardo Silva. Small, careful tools for the web." src="assets/banner-light.svg" width="100%">
+  <img alt="Leonardo Silva. From the first pixel to the production log." src="assets/banner-light.svg" width="100%">
 </picture>
 
-I build web tools and sites in Rio de Janeiro, and keep production systems
-running for a living. Below are a few things I made and care about.
+I design and build interfaces and web tools in Rio de Janeiro, and look after
+them once they are live. Below are a few things I have made.
 
 ## Website Scanner
 
@@ -54,4 +54,4 @@ menu and scroll interactions. Launching soon.
 
 ---
 
-[lsdias.dev](https://www.lsdias.dev/en) · [LinkedIn](https://www.linkedin.com/in/leonardodds) · leonardo@lsdias.dev
+[lsdias.dev](https://www.lsdias.dev/en) · [LinkedIn](https://www.linkedin.com/in/leonardodds) · hello@lsdias.dev

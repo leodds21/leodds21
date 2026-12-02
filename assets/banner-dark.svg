@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Leonardo Silva. Small, careful tools for the web.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Leonardo Silva. From the first pixel to the production log.">
   <defs>
     <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#3DA8FF" stroke-opacity="0.09" stroke-width="1"/></pattern>
     <pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#3DA8FF" stroke-opacity="0.18" stroke-width="1"/></pattern>
@@ -15,7 +15,7 @@
   </g>
   <line x1="268" y1="96" x2="268" y2="204" stroke="#3DA8FF" stroke-opacity=".35"/>
   <text x="300" y="138" fill="#EAF2FF" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-0.5">Leonardo Silva</text>
-  <text x="301" y="178" fill="#9FB3CE" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22">Small, careful tools for the web.</text>
+  <text x="301" y="178" fill="#9FB3CE" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="22">From the first pixel to the production log.</text>
   <text x="301" y="214" fill="#5CE1E6" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="14" letter-spacing="2">RIO DE JANEIRO · LSDIAS.DEV</text>
   <g stroke="#5CE1E6" stroke-width="1.5" fill="none" stroke-opacity=".8"><path d="M1100 40h40v40"/><path d="M100 260H60v-40"/></g>
 </svg>
