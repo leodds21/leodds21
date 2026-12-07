@@ -8,13 +8,16 @@ them once they are live. Below are a few things I have made.
 
 ## Website Scanner
 
-<a href="https://scan.lsdias.dev/en"><img src="assets/website-scanner.jpg" alt="A completed Website Scanner report: overall score, category breakdown and prioritized findings" width="100%"></a>
+<a href="https://scan.lsdias.dev/en"><img src="assets/website-scanner.jpg" alt="A completed Website Scanner report: the overall score as a ring of 100 ticks, the category breakdown and what to fix first" width="100%"></a>
 
 Paste a URL, get an explainable report on security, SEO, accessibility and
-performance, with a short list of what to fix first. Checks run in parallel
-and stream in as they finish; one failing check never blocks the report.
+performance, with a short list of what to fix first. The overall score is a
+ring of 100 ticks: the lit ones add up to the score, and the dark ones show
+which measurement cost each point. Checks run in parallel and stream in as
+they finish; one failing check never blocks the report. Every report gets its
+own link and prints as a PDF.
 
-[Live demo](https://scan.lsdias.dev/en) · [Source](https://github.com/leodds21/website-scanner) · Next.js, TypeScript, Server-Sent Events, Vitest, Playwright
+[Live demo](https://scan.lsdias.dev/en) · [Source](https://github.com/leodds21/website-scanner) · Next.js, TypeScript, Server-Sent Events, Redis, Vitest, Playwright
 
 ## Nortara
 
