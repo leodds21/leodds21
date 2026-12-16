@@ -32,12 +32,12 @@ menu and scroll interactions. Launching soon.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://www.lsdias.dev/en/projects/tres-graos"><img src="assets/tres-graos.jpg" alt="Três Grãos home page: a coffee that still remembers where it came from" width="100%"></a>
+      <a href="https://www.lsdias.dev/en/projects/tres-graos"><img src="assets/tres-graos.webp" alt="Três Grãos home page cycling between the light and dark theme, with the sun turning and birds drifting over the mountains" width="100%"></a>
       <p><strong><a href="https://www.lsdias.dev/en/projects/tres-graos">Três Grãos</a></strong><br>
       A regional coffee house from Minas Gerais: shop, origins and journal, in a warm editorial look.</p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.lsdias.dev/en/projects/routebound"><img src="assets/routebound.jpg" alt="Routebound home page: every load has a direction, with a live route map" width="100%"></a>
+      <a href="https://www.lsdias.dev/en/projects/routebound"><img src="assets/routebound.webp" alt="Routebound home page: the U.S. route map with loads moving along each corridor" width="100%"></a>
       <p><strong><a href="https://www.lsdias.dev/en/projects/routebound">Routebound</a></strong><br>
       B2B freight and distribution across U.S. corridors, with a live route board and network map.</p>
     </td>
